@@ -20,15 +20,14 @@ It is about learning:
 - CI/CD
 - Performance Engineering
 
-## Current Progress
+## ✅ Day 2
 
-### ✅ Day 1
-
-- Domain models
-- Order lifecycle
-- Trade model
-- Business rules
-- Pytest test suite
+- OrderBook implementation
+- Price-time priority matching
+- Order cancellation
+- Best bid / ask
+- Spread calculation
+- Matching engine tests
 
 ## Project Structure
 
